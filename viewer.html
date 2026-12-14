@@ -36,12 +36,7 @@
           <a href="help.html">Help</a>
         </div></div>
       </div>
-      <div class="grp cur">
-        <button class="grp-btn" type="button" aria-expanded="false">Research<span class="chev" aria-hidden="true"></span></button>
-        <div class="menu"><div class="menu-in">
-          <a href="viewer.html" aria-current="page">Viewer</a>
-        </div></div>
-      </div>
+      <a href="viewer.html" aria-current="page">Viewer</a>
       <div class="grp">
         <button class="grp-btn" type="button" aria-expanded="false">Support<span class="chev" aria-hidden="true"></span></button>
         <div class="menu"><div class="menu-in">
@@ -157,7 +152,7 @@ details.vcard .inner{display:grid;gap:14px;padding:4px 0 18px}
           <button class="vbtn" type="button" data-gain="20" aria-pressed="false">20 mm/mV</button></div>
         <div class="grp">
           <button class="vbtn" type="button" id="paperBtn" aria-pressed="true">Paper look</button>
-          <button class="vbtn" type="button" id="filterBtn" aria-pressed="true" title="0.5 Hz high-pass, the usual monitor-mode baseline removal. Display only; the file stays as recorded.">Baseline filter</button>
+          <button class="vbtn" type="button" id="filterBtn" aria-pressed="true" title="0.5 Hz high-pass, the usual way to steady the baseline. Display only; the file stays as recorded.">Baseline filter</button>
           <button class="vbtn" type="button" id="calBtn" aria-pressed="false">Calipers</button>
           <button class="vbtn" type="button" id="printBtn">Print</button></div>
       </div>
@@ -173,7 +168,7 @@ details.vcard .inner{display:grid;gap:14px;padding:4px 0 18px}
         </div>
         <input id="slider" type="range" min="0" max="0" step="0.05" value="0" aria-label="Position in the recording" style="margin-top:8px">
       </div>
-      <p class="small dim noprint">Three rows, each continuing the one above. The square pulse at the left of every row is 1 mV. The clock at the top left of a row is where it starts; the heart rate next to it comes from the file's RR channel when it has one. Baseline filter is the 0.5 Hz high-pass every monitor applies; it only changes the drawing, the file stays as recorded, and you can switch it off. With an RR channel the bar under the strip also shows the heart rate per minute over the whole recording. Drag the strip to move along it. Arrow keys step a tenth of a row; hold Shift or use Page Up and Page Down for all three rows. Printed at 100 % the paper is true to scale (25 mm per second, 10 s per row); on screen it is only as large as your display makes it. Amber dashes are marks the wearer made.</p>
+      <p class="small dim noprint">Three rows, each continuing the one above. The square pulse at the left of every row is 1 mV. The clock at the top left of a row is where it starts; the heart rate next to it comes from the file's RR channel when it has one. Baseline filter is a 0.5 Hz high-pass, the usual way to steady the baseline; it only changes the drawing, the file stays as recorded, and you can switch it off. With an RR channel the bar under the strip also shows the heart rate per minute over the whole recording. Drag the strip to move along it. Arrow keys step a tenth of a row; hold Shift or use Page Up and Page Down for all three rows. Printed at 100 % the paper is true to scale (25 mm per second, 10 s per row); on screen it is only as large as your display makes it. Amber dashes are marks the wearer made.</p>
     </section>
 
     <section class="vcard noprint" aria-label="Marks and notes">
@@ -217,7 +212,7 @@ details.vcard .inner{display:grid;gap:14px;padding:4px 0 18px}
     <div><h2>Legal</h2><ul><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms of use</a></li><li><a href="accessibility.html">Accessibility</a></li><li><a href="help.html">Third-party licences</a></li></ul></div>
     <div><h2>Contact</h2><ul><li><a href="contact.html">help@fairestheart.com</a></li><li>Fairest Media LLC</li><li>United States</li></ul></div>
   </div>
-  <div class="legal-line">© 2026 Fairest Media LLC. Polar and Polar H10 are trademarks of Polar Electro Oy. Google Play is a trademark of Google LLC. Android is a trademark of Google LLC. As an Amazon Associate, Fairest Media LLC earns from qualifying purchases made through the Amazon links on this site.</div>
+  <div class="legal-line">© 2026 Fairest Media LLC. Polar and Polar H10 are trademarks of Polar Electro Oy. Google Play is a trademark of Google LLC. Android is a trademark of Google LLC. iPhone and TestFlight are trademarks of Apple Inc. As an Amazon Associate, Fairest Media LLC earns from qualifying purchases made through the Amazon links on this site.</div>
 </footer>
 
 <script src="site.js?v=0.111.17"></script>
