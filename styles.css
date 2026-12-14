@@ -274,3 +274,23 @@ details p{padding-bottom:16px}
 .hero-why{margin:0}.hero-why a{color:var(--teal);font-weight:500}
 
 .sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---------- drawn figures (privacy, get started) and the keep-time bars (plans) ---------- */
+.figure{margin:0;display:grid;gap:10px}
+.figure .draw{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);padding:18px;overflow-x:auto}
+.figure svg{display:block;width:100%;min-width:600px;height:auto}
+.figure figcaption{color:var(--dim);font-size:15px}
+.figure text{font-family:var(--font);font-size:13.5px;fill:var(--fg)}
+.figure .s{font-size:11.5px;fill:var(--dim)}
+.figure .bx{fill:var(--card);stroke:var(--line)}
+.figure .zone{fill:none;stroke:var(--teal-dim);stroke-dasharray:5 4}
+.figure .zt{fill:var(--teal);font-weight:500}
+.figure .ar{stroke:var(--faint);stroke-width:1.5;fill:none}
+.figure .ah{fill:var(--faint)}
+.figure .mk{fill:#ff6240}.figure .mkt{fill:#1a0703;font-weight:500}.figure .mks{fill:#1a0703;font-size:11.5px}
+.keep{display:grid;gap:12px;margin:14px 0 6px}
+.keep .row{display:grid;grid-template-columns:minmax(0,260px) 1fr;gap:14px;align-items:center;font-size:16px;color:#c9cfd8}
+.keep .tr{height:12px;border-radius:6px;background:var(--card2);overflow:hidden}
+.keep .tr i{display:block;height:100%;border-radius:6px;background:var(--teal)}
+.keep .tr i.m{background:#ff6240}
+@media(max-width:560px){.keep .row{grid-template-columns:1fr;gap:5px}}
