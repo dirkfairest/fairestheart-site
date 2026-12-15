@@ -65,17 +65,17 @@ p{margin:0}
 @media(min-width:900px){.bar .cta{display:inline-flex;margin-left:10px}}
 .bar .cta.beta{display:none}
 @media(min-width:1240px){.bar .cta.beta{display:inline-flex}}
-/* Phones: one small store button between the wordmark and the menu button.
+/* Tablets: one small store button between the wordmark and the menu button
+   (a phone has the store buttons in view at the top of the page).
    Google Play by default; site.js marks an iPhone or iPad (html.ios), which
    shows the beta button in its place. */
 .bar .cta .short{display:none}
-@media(max-width:899px){
+@media(min-width:600px) and (max-width:899px){
   .bar .cta{display:inline-flex;order:1;margin-left:auto;padding:9px 14px;font-size:14px}
   .bar .cta .long{display:none}.bar .cta .short{display:inline}
   .bar .menu-btn{order:2;margin-left:0}
   html.ios .bar .cta{display:none}html.ios .bar .cta.beta{display:inline-flex}
 }
-@media(max-width:480px){.bar .wrap{gap:8px}.brand{font-size:13px;letter-spacing:.12em;gap:8px}.bar .cta .store{display:none}}
 .menu-btn{display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);color:var(--fg);border-radius:999px;width:44px;height:44px;cursor:pointer;font:inherit}
 /* The pill (five items, ~490 px), the wordmark and the store button need
    about 1,000 px. Narrower: the pill folds behind the menu button, as a list
