@@ -1,4 +1,6 @@
 (function(){
+  // an iPhone or iPad gets the beta button in the phone header (styles.css)
+  if(/iPhone|iPad|iPod/.test(navigator.userAgent))document.documentElement.classList.add('ios');
   var nav=document.getElementById('nav'), btn=document.getElementById('menuBtn');
   btn.addEventListener('click',function(){var o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o?'true':'false')});
   // the three groups: a tap or Enter on the button opens one and closes the
