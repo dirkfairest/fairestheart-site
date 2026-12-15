@@ -63,6 +63,8 @@ p{margin:0}
 .cta.teal{background:var(--teal);color:var(--teal-ink)}
 .bar .cta{display:none}
 @media(min-width:900px){.bar .cta{display:inline-flex;margin-left:10px}}
+.bar .cta.beta{display:none}
+@media(min-width:1240px){.bar .cta.beta{display:inline-flex}}
 .menu-btn{display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);color:var(--fg);border-radius:999px;width:44px;height:44px;cursor:pointer;font:inherit}
 /* The pill (five items, ~490 px), the wordmark and the store button need
    about 1,000 px. Narrower: the pill folds behind the menu button, as a list
