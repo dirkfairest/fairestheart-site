@@ -18,7 +18,7 @@
 <meta name="twitter:image" content="https://fairestheart.com/og-1200x630.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="styles.css?v=0.115.0-d0cd1a">
+<link rel="stylesheet" href="styles.css?v=0.116.0-d0cd1a">
 </head><body>
 <a class="skip" href="#main">Skip to main content</a>
 <!-- ============ title bar ============ -->
@@ -76,7 +76,7 @@
       <figcaption>Everything happens on your phone. Nothing leaves it until you tap Share.</figcaption>
     </figure>
     <nav class="toc" aria-label="Sections"><a href="#1-what-the-app-does">1 What the app does</a><a href="#2-data-the-app-stores-on-your-phone">2 Data the app stores on your phone</a><a href="#3-data-that-leaves-your-phone">3 Data that leaves your phone</a><a href="#4-data-we-collect">4 Data we collect</a><a href="#5-health-connect-and-apple-health">5 Health Connect and Apple Health</a><a href="#6-permissions-the-app-asks-for-and-why">6 Permissions the app asks for, and why</a><a href="#7-deleting-your-data">7 Deleting your data</a><a href="#8-children">8 Children</a><a href="#9-changes">9 Changes</a><a href="#10-who-we-are">10 Who we are</a></nav>
-<p><strong>Effective date:</strong> 2026-10-26 · <strong>Applies to:</strong> the app "Fairest Heart" on Android and on iPhone, published by Fairest Media LLC. <strong>Contact:</strong> help@fairestheart.com</p>
+<p><strong>Effective date:</strong> 2026-12-21 · <strong>Applies to:</strong> the app "Fairest Heart" on Android and on iPhone, published by Fairest Media LLC. <strong>Contact:</strong> help@fairestheart.com</p>
 <div class="note">Short version: the app has no internet access. Everything it records stays on your phone until you choose to share it. We receive nothing from the app.</div>
 <h2 id="1-what-the-app-does">1. What the app does</h2>
 <p>Fairest Heart records, displays and exports the data your Polar H10 chest strap provides over Bluetooth: the single-lead ECG trace, heart rate, R-R intervals, heart-rate variability (HRV), strap contact and motion. It is not a medical device and does not analyse your heart rhythm.</p>
@@ -85,6 +85,7 @@
 <div class="tbl"><table>
 <tr><th>Data</th><th>Why it is stored</th><th>Where</th></tr>
 <tr><td>ECG samples, R-R intervals, heart rate, HRV figures, accelerometer samples, strap battery and contact</td><td>They are the recording</td><td>App-private storage (EDF+ and CSV files)</td></tr>
+<tr><td>Figures worked out from a recording (heart rate and HRV per minute, breathing, sleep, steps, movement, counts) and the ECG a few minutes either side of each mark</td><td>So your history stays after the ECG itself is deleted or cleaned up. Kept for at least a year; the app never deletes them by itself</td><td>App-private storage</td></tr>
 <tr><td>Marks and diary notes you add (time, label, free text)</td><td>You asked the app to remember them</td><td>App-private storage</td></tr>
 <tr><td>Profile fields you may enter: name, date of birth, sex, study ID</td><td>Written into the header of every EDF+ recording file and into the PDF so a shared recording says whose it is; date of birth and sex set your estimated maximum heart rate for training zones</td><td>App settings on the phone, and inside each recording file</td></tr>
 <tr><td>Settings: chosen strap, alert thresholds, appearance, which panels are shown</td><td>To remember your choices</td><td>App settings on the phone</td></tr>
@@ -118,9 +119,13 @@
 <p>The table above is Android. <strong>On iPhone</strong> the app asks for two things only: Bluetooth, to find and talk to your Polar H10, also while the phone is locked (the app's Bluetooth background mode is what keeps an overnight recording going), and notifications, for the "recording stopped" notice and the heart-rate alert while the app is in the background. There is no location, battery or start-after-reboot permission on iPhone, and an iPhone cannot start a recording again after a restart or an app update: the app only tells you that the recording ended, and you start the next one yourself.</p>
 <h2 id="7-deleting-your-data">7. Deleting your data</h2>
 <ul>
-<li>Delete a recording in the app, or every recording from the Recordings tab. This removes the app's own copy. The copy in <strong>Download/FairestHeart</strong> (Android) or in the Files app (iPhone) stays until you delete it there (we are changing this so that Delete removes both; until then the app tells you).</li>
+<li><strong>Delete</strong> removes the ECG and the motion signal of a recording from the app, and their copy in <strong>Download/FairestHeart</strong> (Android) or the Files app (iPhone). The figures worked out from it stay on your phone, and so do your marks with the ECG a few minutes either side of each. The app tells you this before you confirm, and whether you sent a backup of that recording.</li>
+<li><strong>Delete everything</strong> removes the whole recording: ECG, figures, marks and the ECG kept around marks. It is in the same place as Delete, and under Recordings, Add an ECG back, for a recording whose ECG is already gone. It cannot be undone.</li>
+<li><strong>Free space</strong> and, on the Free and Plus plans, the automatic clean-up remove the ECG of older recordings in the same way as Delete. The figures stay.</li>
+<li><strong>Adding an ECG back.</strong> If you kept the file (Back up, or your own copy), Recordings, Add an ECG back puts the ECG of a recording back beside its figures. An ECG you added back stays until you delete it yourself.</li>
+<li>All of this is on your phone only. We receive none of it and cannot delete or restore anything for you.</li>
 <li>Clear the profile fields in Settings. Recordings already written keep the header they were written with.</li>
-<li>Uninstalling the app removes its private storage. On Android the copies in Download/FairestHeart remain yours to delete there; on iPhone uninstalling also removes the Fairest Heart folder in Files. Anything you shared elsewhere remains where you sent it.</li>
+<li>Uninstalling the app removes its private storage, the kept figures included. On Android the copies in Download/FairestHeart remain yours to delete there; on iPhone uninstalling also removes the Fairest Heart folder in Files. Anything you shared elsewhere remains where you sent it.</li>
 <li>The app does not back up to Google's cloud backup (Android Auto Backup is disabled for this app). On iPhone the app asks iOS to keep its working recordings out of iCloud and computer backups; the copies in the Files folder are ordinary files and follow your iPhone's own backup settings.</li>
 </ul>
 <h2 id="8-children">8. Children</h2>
@@ -144,5 +149,5 @@
   <div class="legal-line">© 2026 Fairest Media LLC. Polar and Polar H10 are trademarks of Polar Electro Oy. Google Play is a trademark of Google LLC. Android is a trademark of Google LLC. Apple, the Apple logo, iPhone and TestFlight are trademarks of Apple Inc. As an Amazon Associate, Fairest Media LLC earns from qualifying purchases made through the Amazon links on this site.</div>
 </footer>
 
-<script src="site.js?v=0.115.0-d0cd1a"></script>
+<script src="site.js?v=0.116.0-d0cd1a"></script>
 </body></html>
