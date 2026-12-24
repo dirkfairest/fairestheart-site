@@ -1,0 +1,1 @@
+Roboto (Light, Regular, Medium, Bold) by Google, Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0 (full text in this repository: android/assets/fonts/LICENSE-Roboto.txt). Copied unchanged from the Flutter SDK's material_fonts.

@@ -1,12 +1,18 @@
 /* Layout: the app's own screens stretched to a site. One dark ground, glass cards,
    a frosted title bar on top, a floating nav pill like the app's bottom bar. */
+/* Roboto is served from this site (docs/site/fonts, Apache 2.0): no page asks
+   another host for anything. Monospace is the reader's own system font. */
+@font-face{font-family:"Roboto";font-weight:300;font-display:swap;src:url(fonts/Roboto-Light.ttf) format("truetype")}
+@font-face{font-family:"Roboto";font-weight:400;font-display:swap;src:url(fonts/Roboto-Regular.ttf) format("truetype")}
+@font-face{font-family:"Roboto";font-weight:500;font-display:swap;src:url(fonts/Roboto-Medium.ttf) format("truetype")}
+@font-face{font-family:"Roboto";font-weight:700;font-display:swap;src:url(fonts/Roboto-Bold.ttf) format("truetype")}
 :root{
   --bg:#0b0e14; --bg2:#0f131b; --card:#151a23; --card2:#1a2029; --line:#232a36;
   --fg:#e6e9ef; --dim:#9aa3b2; --faint:#848d9c;
   --teal:#5fe3c8; --teal-ink:#04211c; --teal-dim:#2f8f7d;
   --amber:#fbbf24; --amber-ink:#2a1d00; --red:#f26d7d; --lav:#b9a6ff;
   --font:"Roboto",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
-  --mono:"Roboto Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
   --r:22px; --r-s:14px; --max:1080px; --gut:20px;
   color-scheme:dark;
 }
