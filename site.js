@@ -11,7 +11,7 @@
   document.addEventListener('click',function(e){if(!nav.contains(e.target))closeAll()});
   // Narrow screens show each group's name as a plain caption over its links:
   // not a control there, so out of the tab order and hidden from speech output.
-  var narrow=window.matchMedia&&window.matchMedia('(max-width:1040px)');
+  var narrow=window.matchMedia&&window.matchMedia('(max-width:1140px)');
   function caps(){var n=!!(narrow&&narrow.matches);grps.forEach(function(g){var b=g.querySelector('.grp-btn');
     if(n){b.setAttribute('tabindex','-1');b.setAttribute('aria-hidden','true')}else{b.removeAttribute('tabindex');b.removeAttribute('aria-hidden')}})}
   caps();
