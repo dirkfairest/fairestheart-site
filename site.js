@@ -1,6 +1,16 @@
 (function(){
   // an iPhone or iPad gets the beta button in the tablet header (styles.css)
   if(/iPhone|iPad|iPod/.test(navigator.userAgent))document.documentElement.classList.add('ios');
+  // A link such as ?src=2b says which post a visitor came from. It is handed to
+  // Google Play as the install's source and kept in the links between pages;
+  // nothing is stored in the browser or sent to us.
+  var src=(/[?&]src=([\w-]{1,24})(?=&|#|$)/.exec(location.search)||[])[1];
+  if(src)[].forEach.call(document.querySelectorAll('a[href]'),function(a){
+    var h=a.getAttribute('href');
+    if(h.indexOf('https://play.google.com/store/apps/details?')===0)
+      a.href=h+'&referrer='+encodeURIComponent('utm_source='+src+'&utm_medium=post&utm_campaign=outreach');
+    else if(/^[\w-]+\.html(#|$)/.test(h))a.href=h.replace('.html','.html?src='+src);
+  });
   var nav=document.getElementById('nav'), btn=document.getElementById('menuBtn');
   btn.addEventListener('click',function(){var o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o?'true':'false')});
   // the three groups: a tap or Enter on the button opens one and closes the
